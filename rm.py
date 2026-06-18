@@ -1,0 +1,2 @@
+print="nanjil"
+print(print)
